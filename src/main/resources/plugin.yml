@@ -1,0 +1,25 @@
+name: AdminTools
+version: '1.0'
+main: de.admintools.AdminTools
+api-version: '1.21.11'
+commands:
+  inv:
+    description: Inventar eines Spielers ansehen
+    aliases: [inf]
+    usage: "/inv <Spieler>"
+    permission: admintools.admin
+  ec:
+    description: Endertruhe eines Spielers ansehen
+    usage: "/ec <Spieler>"
+    permission: admintools.admin
+  player:
+    description: Spawnpunkt eines Spielers anzeigen
+    usage: "/player spawnpoint <Spieler>"
+    permission: admintools.admin
+  vanish:
+    description: Unsichtbar werden
+    usage: "/vanish"
+    permission: admintools.admin
+permissions:
+  admintools.admin:
+    default: op
